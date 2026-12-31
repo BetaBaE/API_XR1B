@@ -120,7 +120,7 @@ exports.GetAttestationCount = async (req, res, next) => {
 };
 /* 
 Fonction pour créer une attestation fiscale en fonction de l'id du fournisseur.
-La date d'expédition est calculée en ajoutant 6 mois à la date de début.
+La date d'expédition est calculée en ajoutant 3 mois à la date de début.
 */
 
 exports.CreateAttestation = async (req, res) => {
@@ -149,7 +149,7 @@ exports.CreateAttestation = async (req, res) => {
                                   (@idfournisseur
                                   ,@numAttestation
                                   ,@dateDebut
-                                  ,DATEADD(MONTH, 6, @dateDebut)
+                                  ,DATEADD(MONTH, 3, @dateDebut)
                                   ,@redacteur
                           );
     

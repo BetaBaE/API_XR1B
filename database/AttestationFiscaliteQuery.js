@@ -121,7 +121,7 @@ exports.AttestationFiscalite = {
       @idfournisseur,
       @numAttestation,
       @dateDebut,
-      DATEADD(MONTH, 6, @dateDebut), -- Définit automatiquement la date d'expiration à 6 mois à partir de la date de début
+      DATEADD(MONTH, 3, @dateDebut), -- Définit automatiquement la date d'expiration à 3 mois à partir de la date de début
       @redacteur
     );
   `,
